@@ -1,0 +1,12 @@
+# Datos locales de servicios
+**/data/
+**/*.db
+**/*.sqlite
+
+# Secretos
+.env
+*.key
+*.pem
+
+# OS
+.DS_Store
